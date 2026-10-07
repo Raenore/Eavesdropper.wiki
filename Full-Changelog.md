@@ -293,7 +293,14 @@ Eavesdropper's initial release build, targeting Midnight Pre-Patch.
 ### Added  
 - Initial release.  
 
-[unreleased]: https://github.com/Raenore/Eavesdropper/compare/0.4.0...HEAD
+[unreleased]: https://github.com/Raenore/Eavesdropper/compare/0.7.0...HEAD
+[0.7.0]: https://github.com/Raenore/Eavesdropper/compare/0.6.2...0.7.0
+[0.6.2]: https://github.com/Raenore/Eavesdropper/compare/0.6.1...0.6.2
+[0.6.1]: https://github.com/Raenore/Eavesdropper/compare/0.6.0...0.6.1
+[0.6.0]: https://github.com/Raenore/Eavesdropper/compare/0.5.1...0.6.0
+[0.5.1]: https://github.com/Raenore/Eavesdropper/compare/0.5.0...0.5.1
+[0.5.0]: https://github.com/Raenore/Eavesdropper/compare/0.4.1...0.5.0
+[0.4.1]: https://github.com/Raenore/Eavesdropper/compare/0.4.0...0.4.1
 [0.4.0]: https://github.com/Raenore/Eavesdropper/compare/0.3.0...0.4.0
 [0.3.0]: https://github.com/Raenore/Eavesdropper/compare/0.2.4...0.3.0
 [0.2.4]: https://github.com/Raenore/Eavesdropper/compare/0.2.3...0.2.4
